@@ -71,4 +71,4 @@ DBlog博客依赖于Redis，请参考【[DBlog-项目说明](https://gitee.com/y
 
 
 ### 其他问题
-如在使用过程中遇到其他问题，可以提交[Issue](https://gitee.com/yadong.zhang/DBlog/issues)，或者进QQ群讨论：[190886500](http://shang.qq.com/wpa/qunwpa?idkey=9f986e9b33b1de953e1ef9a96cdeec990affd0ac7855e00ff103514de2027b60)
+如在使用过程中遇到其他问题，可以提交[Issue](https://github.com/zhangyd-c/DBlog/issues)，或者进QQ群讨论：[190886500](http://shang.qq.com/wpa/qunwpa?idkey=9f986e9b33b1de953e1ef9a96cdeec990affd0ac7855e00ff103514de2027b60)
